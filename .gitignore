@@ -1,0 +1,19 @@
+# Файлы IDE
+.idea/
+*.iml
+*.iws
+
+# Папка сборки Maven
+target/
+
+# Файлы операционной системы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Логи
+*.log
+
+# Временные файлы
+*.tmp
+*.temp
